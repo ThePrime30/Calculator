@@ -1,2 +1,2 @@
-# Calculator
+# Calculato
 just a simple calculator.
